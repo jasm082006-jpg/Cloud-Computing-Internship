@@ -30,7 +30,7 @@ Cloud Environment Setup Successful
 - ### Project Structure
 
 Cloud-Computing-Internship/
-- hello.py
+- hello.py.
 - output.png
 - README.md
 
