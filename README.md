@@ -27,3 +27,9 @@ Cloud Environment Setup Successful
 - Configured the development environment.
 - Learned Git basics.
 - Understood cloud computing fundamentals.
+- Cloud-Computing-Internship/
+│
+├── hello.py
+├── output.png
+└── README.md
+python hello.py
