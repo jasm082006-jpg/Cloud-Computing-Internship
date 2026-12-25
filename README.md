@@ -36,4 +36,4 @@ Cloud-Computing-Internship/
 
 ### How to Run
 
-python hello.py
+python hello.py.
